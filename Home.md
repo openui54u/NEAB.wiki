@@ -65,6 +65,6 @@ There are several solutions or workarounds can be found to the problem of not kn
 Learn them by heart. Ride fashioned on your knowledge.
 For each trip, an app (several?), Website, write them down, type it into the navigation system when they are new. Use Navigation System.
 Save all fast chargers in your phone under contacts, easy to find, hard to keep track.
-Download a database (which?) All known fast chargers in the Netherlands (if you only GB drive) and import them into your navigation. Downside: there are few websites that disclose this information for download and if they are, it may be that they are not complete, up to date, have proper filters (24h), ...
+Download a database (which?) All known fast chargers in the Netherlands (if you only drive in Holland ) and import them into your navigation. Downside: there are few websites that disclose this information for download and if they are, it may be that they are not complete, up to date, have proper filters (24h), ...
 Disadvantage: There is no app that helps you to convert these (GPX) storedlocation.slc data to the file required for import.
 to import the address book, the solution lies in connecting with a current database, select the data all or part of imports, making a storedlocation.slc file and offer it on SD or USB to the navigation system (Navteq).
