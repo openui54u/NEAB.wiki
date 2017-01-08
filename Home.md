@@ -25,7 +25,7 @@ Snelladers waar je zelf geladen hebt, komen in je systeem te staan als oplaadpun
 Gebruikers 'weten' waar de snelladers staan, slaan ze op in hun Contacts in hun mobiel, houden lijstjes bij, prikborden, gebruiken apps, websites van verschillende bronnen, met het doel: het vergaren van actueel en betrouwbare informatie van (snel)laders zodat ze van A naar B kunnen rijden , inclusief het laden onderweg of op bestemming.
 Tijdens het rijden op de snelweg is het geluid bij een opgelsagen adres ( max. 500m) te kort bij om op tijd af te slaan.
 De snellader informatie moet up to date zijn en eenvoudig selecteerbaar/herkenbaar in het adresboek. Zonder de naam te weten van de rustplaats ( Fastned ) of  te 'weten' welke lader je net kan halen ( ervaring ), zal de EV gebruiker ondersteuning wensen waar er geladen dient te worden.
-4 Oplossing
+### **4 Oplossing**
 Er zijn verschillende oplossingen of 'workarounds' te vinden voor het probleem van niet weten waar de snelladers staan. Allen hebben voor- en nadelen.
 Leer ze uit je hoofd. Rijd ouderwets op je kennis.
 Kijk voor elke rit, op een app ( meerdere ? ) , website, schrijf ze op, type ze in het navigatie systeem wanneer ze nieuw zijn. Gebruik Navigatie systeem.
@@ -60,7 +60,7 @@ Fast chargers which you have loaded themselves appear in your system as a chargi
 Users 'know' where the fast chargers are they save to their Contacts in their mobile, keep lists at, bulletin boards, use apps, websites of different sources, with the aim to gather timely and reliable information from (fast) charger so they can drive from A to B, including loading route or at destination.
 While driving on the highway is the sound with a clean by broom regularly address (max. 500m) short in order to save on time.
 The fast charger information is up to date and easily selectable / recognizable in the address book. Without knowing the name of the resting place (Fastned) or to know which charger you can get just (experience), the EA will support user needs where there needs to be loaded.
-**4 Solution**
+### **4 Solution**
 There are several solutions or workarounds can be found to the problem of not knowing where the stand fast chargers. All have advantages and disadvantages.
 Learn them by heart. Ride fashioned on your knowledge.
 For each trip, an app (several?), Website, write them down, type it into the navigation system when they are new. Use Navigation System.
