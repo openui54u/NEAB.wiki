@@ -1,5 +1,8 @@
 # Welcome to the NEAB wiki!
 
+> NEAB: Nissan Electric Address Book 
+
+
 ## * {NL}
 De Address Book Tool refereert aan de mogelijkheid om in het Navigatiesysteem van de Nissan Electric : de leaf en de e-nv200 de opgeslagen addressen te importeren en exporteren. De eerste generatie kan dit door middel van een sd kaart achter het scherm : onder de cd speler in de linker slot te steken. Tweede en derde generatie leaf's kunnen dit door middel van de usb aansluiting in het middelconsole.
 Op het moment van schrijven zijn er 260.000 Nissan leaf en nog een tiental duizend env200's waarbij de rijders momenteel een of meerdere problemen ondervinden.
