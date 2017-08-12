@@ -1,1 +1,1 @@
-The project is currently built to beta version without github. In March 2017 in The Netherlands during our first anniversary of the Dutch Nissan Electric Club, this app will be presented. Going to github and share the initial beta version is done after beta.
+The project is currently built to beta version without github. In 2017 in The Netherlands during one of the Dutch Nissan Electric Club days, this app will be presented. Going to github and share the initial beta version is done after beta.
