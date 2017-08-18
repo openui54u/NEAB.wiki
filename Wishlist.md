@@ -5,7 +5,7 @@ Features to investigate:
 * Edit   your own compilation if POI
 * Show   Custom List (favourites), Databases info, ( statistics and source of info to location)
 * Map    GPS location, show chargepoint on layer, add circle(s) with radius to get idea of distance around a marker. Make icons such it shows differences between locations ( color, logo ). 
-* Social charging: Show GPS location of other app users. Feedback QC status / photo linked to databases (opensourced) .
+* Social charging: Show GPS location of other app users. Feedback QC status / photo linked to databases (opensourced) . Chat function to other users. 1:1 and group chat.
 * Route  From - To lookup, Start/End/Via markers  , make list of used QC's : add as favourites , export / save route to slc file.
 * Interactive: Speak / SpeechRecognition to give a total handsfree experience to the mobile user while driving.
 * RSS feeds for information
